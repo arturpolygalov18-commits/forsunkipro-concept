@@ -1,102 +1,137 @@
 <!doctype html>
-<html lang="ru">
-<head><meta name="robots" content="noindex,nofollow">
+<html lang="ru" data-catalog-view="sneak" data-catalog-integrated data-home-only>
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ФорсункиПро | Поиск форсунок и запрос для СТО</title>
-  <meta name="description" content="Концепт первых двух блоков главной страницы ФорсункиПро.">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <meta name="description" content="Форсунки, ТНВД и комплектующие для дизельных топливных систем. Поиск запчастей по артикулу.">
+  <title>ФорсункиПро | Топливная аппаратура и запчасти</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css?v=2511b">
+  <link rel="stylesheet" href="haven.css?v=center-flight">
+  <link rel="stylesheet" href="catalog-variants.css?v=brand">
+  <link rel="stylesheet" href="brand.css?v=offers">
+  <link rel="stylesheet" href="assembly.css">
+  <link rel="stylesheet" href="home.css?v=composition">
+  <script src="haven-assets.js?v=composition" defer></script>
+  <script src="app.js?v=unified" defer></script>
+  <script src="haven-motion.js?v=motion-search" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="https://forsunkipro.ru/" aria-label="ФорсункиПро, действующий сайт">
-        <img src="assets/logo.png" alt="ФорсункиПро" width="290" height="49">
-      </a>
-      <nav class="main-nav" aria-label="Основное меню">
-        <a href="https://forsunkipro.ru/catalog/">Каталог</a>
-        <a href="https://forsunkipro.ru/company/usloviya-sotrudnichestva/">Условия сотрудничества</a>
-        <a href="https://forsunkipro.ru/company/delivery/">Доставка</a>
-        <a href="https://forsunkipro.ru/company/contacts/">Контакты</a>
-      </nav>
-      <a class="header-phone" href="tel:+78002502743">8 800 250-27-43</a>
-      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
-    </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню" hidden>
-      <a href="https://forsunkipro.ru/catalog/">Каталог</a>
-      <a href="https://forsunkipro.ru/company/usloviya-sotrudnichestva/">Условия сотрудничества</a>
+<body data-page="home">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead shell">
+    <a class="brand" href="index.html" aria-label="ФорсункиПро, главная"><img src="assets/logo.png" alt="ФорсункиПро" width="300" height="53"></a>
+    <nav class="nav" id="menu" aria-label="Основное меню">
+      <a href="catalog.html" data-catalog-nav>Каталог</a>
+      <a href="https://forsunkipro.ru/company/usloviya-sotrudnichestva/">Для СТО и опта</a>
       <a href="https://forsunkipro.ru/company/delivery/">Доставка</a>
       <a href="https://forsunkipro.ru/company/contacts/">Контакты</a>
-      <a href="tel:+78002502743">8 800 250-27-43</a>
     </nav>
+    <div class="header-actions">
+      <a class="phone" href="tel:+78002502743" aria-label="Позвонить 8 800 250-27-43">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 3-2 1c-3 2 .3 8 4.6 12.3s10 7.5 12.3 4.6l.8-2c.2-.6 0-1.2-.6-1.5l-3.7-2c-.5-.3-1.1-.2-1.5.2l-1.5 1.4c-2.9-1.3-6.1-4.6-7.4-7.4l1.5-1.4c.4-.4.5-1.1.2-1.6l-1.5-3c-.3-.6-.8-.8-1.2-.6Z"/></svg>
+        <span>8 800 250-27-43</span>
+      </a>
+      <a class="nav-selection" href="#selection" aria-label="Помощь с подбором"><span>Помощь с подбором</span><span aria-hidden="true">Подбор</span></a>
+    </div>
+    <button class="menu-button" type="button" aria-label="Меню" aria-controls="menu" aria-expanded="false" data-menu><span aria-hidden="true"></span></button>
   </header>
 
-  <main>
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="hero-copy-inner">
-          <p class="section-kicker">Топливная аппаратура и комплектующие</p>
-          <h1 id="hero-title">Найдите форсунку <br>по её номеру</h1>
-          <p class="hero-description">Форсунки, ТНВД и запчасти для ремонта. Введите маркировку детали и перейдите к товарам в действующем каталоге.</p>
-          <form class="search-form" action="https://forsunkipro.ru/catalog/" method="get" role="search">
-            <label for="part-number">Номер форсунки или артикул</label>
-            <div class="search-row">
-              <input id="part-number" name="q" type="search" placeholder="Например, 0445120057" autocomplete="off" required>
-              <button type="submit">Найти в каталоге</button>
-            </div>
+  <main id="main" class="shell">
+    <section class="hero haven-screen" aria-labelledby="hero-title" data-haven data-haven-intro>
+      <div class="haven-stage" aria-hidden="true" data-haven-stage></div>
+      <img class="hero-feature" src="assets/haven/detail-macro.webp" alt="" width="1260" height="420" fetchpriority="high">
+      <div class="hero-content haven-content">
+        <h1 id="hero-title">
+          <span class="assembly-headline">Дизельные<br>запчасти</span>
+          <span class="haven-title-line">Топливная <img class="haven-inset" src="assets/haven/detail-macro.webp" alt="" width="1260" height="420" fetchpriority="high"> аппаратура</span>
+          <span class="haven-title-offer">Форсунки, ТНВД<br>и комплектующие</span>
+        </h1>
+        <p class="hero-intro">Запчасти для дизельных двигателей</p>
+        <p class="assembly-intro">Форсунки, ТНВД и комплектующие</p>
+        <div class="home-actions">
+          <form class="search hero-search" role="search" aria-label="Найти запчасть" action="catalog.html" method="get" data-hero-search>
+            <label class="sr-only" for="hero-query">Название детали или артикул</label>
+            <span class="hero-search-field">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="hero-query" name="q" placeholder="Название детали или артикул" type="search" autocomplete="off" maxlength="100" enterkeyhint="search">
+            </span>
+            <button class="button" type="submit">Найти</button>
           </form>
-          <a class="help-link" href="https://forsunkipro.ru/company/articles/markirovka_dizelnykh_forsunok_gde_nayti_nomer_i_kak_ego_rasshifrovat/">Где найти номер на форсунке</a>
+          <a class="home-catalog-link" href="catalog.html">В каталог <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="hero-visual" aria-label="Фотографии форсунок из каталога ФорсункиПро">
-        <div class="visual-topline">Реальные детали из каталога</div>
-        <figure class="product-photo main-photo">
-          <img src="assets/injector-denso-large.jpg" alt="Топливная форсунка Denso из каталога ФорсункиПро">
-        </figure>
-        <figure class="product-photo small-photo left-photo">
-          <img src="assets/injector-iveco-large.jpg" alt="Форсунка для IVECO и CASE NEW HOLLAND из каталога ФорсункиПро">
-        </figure>
-        <figure class="product-photo small-photo right-photo">
-          <img src="assets/injector-cummins-large.jpg" alt="Форсунка Cummins из каталога ФорсункиПро">
-        </figure>
-        <a class="visual-catalog" href="https://forsunkipro.ru/catalog/forsunki_common_rail_i_mekhanicheskie/">Все форсунки в каталоге</a>
-      </div>
-    </section>
+</section>
 
-    <section class="trade shell" aria-labelledby="trade-title">
-      <div class="trade-heading">
-        <p class="section-kicker">Для СТО и дизельных центров</p>
-        <h2 id="trade-title">Закупаете запчасти<br>для работы с клиентами?</h2>
-        <p>Соберите номера нужных деталей в одном запросе. Команда ФорсункиПро уточнит наличие и рассчитает условия закупки.</p>
-      </div>
-      <div class="trade-panel">
-        <div class="trade-info">
-          <h3>Один запрос по вашим позициям</h3>
-          <p>Форсунки, распылители, детали для ремонта и ТНВД. Укажите артикулы и количество, чтобы обсудить поставку для сервиса.</p>
-          <div class="trade-links">
-            <a href="https://forsunkipro.ru/catalog/">Открыть каталог</a>
-            <a href="https://forsunkipro.ru/company/usloviya-sotrudnichestva/">Условия сотрудничества</a>
-          </div>
-          <div class="trade-fact">Оптовые цены и остатки на складах доступны после регистрации на действующем сайте.</div>
+    <div data-catalog-mount hidden></div>
+    <section class="catalog-benefits" id="offers" aria-labelledby="offers-title">
+      <h2 id="offers-title">Ассортимент и поставки</h2>
+      <article class="catalog-benefit catalog-benefit--dark catalog-benefit--lead">
+        <div class="benefit-copy">
+          <h3>Форсунки</h3>
+          <p>Common Rail и механические форсунки для дизельных двигателей.</p>
+          <a class="benefit-link" href="catalog.html?category=injectors">Смотреть форсунки <span aria-hidden="true">→</span></a>
         </div>
-        <div class="request-card">
-          <h3>Запросить наличие<br>и оптовый расчёт</h3>
-          <p>Перечислите номера деталей и нужное количество. По кнопке откроется письмо в ФорсункиПро с вашим запросом.</p>
-          <form id="trade-request">
-            <label for="request-details">Артикулы и количество</label>
-            <textarea id="request-details" name="details" rows="4" placeholder="Например: 0445120057, 4 шт." required></textarea>
-            <button type="submit">Открыть письмо с запросом</button>
-          </form>
-          <p class="form-note">Письмо откроется в вашей почтовой программе. Отправка остаётся за вами.</p>
-          <a class="contact-line" href="tel:+78002502743">Или позвоните: 8 800 250-27-43</a>
+        <div class="benefit-art">
+          <img src="assets/catalog-cards/editorial-injector.webp" alt="" width="1440" height="892" loading="lazy">
         </div>
+      </article>
+      <article class="catalog-benefit catalog-benefit--silver catalog-benefit--pump">
+        <div class="benefit-copy">
+          <h3>ТНВД</h3>
+          <p>Топливные насосы высокого давления.</p>
+          <a class="benefit-link" href="catalog.html?category=pumps">Смотреть ТНВД <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="benefit-art">
+          <img src="assets/haven/pieces-studio/5.webp" alt="" width="900" height="822" loading="lazy">
+        </div>
+      </article>
+      <article class="catalog-benefit catalog-benefit--dark">
+        <div class="benefit-copy">
+          <h3>Запчасти для ремонта</h3>
+          <p>Клапаны, уплотнения и ремкомплекты для форсунок и насосов.</p>
+          <a class="benefit-link" href="catalog.html?category=repair">К запчастям <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="benefit-art">
+          <img src="assets/catalog-cards/offer-repair.webp" alt="" width="960" height="640" loading="lazy">
+        </div>
+      </article>
+      <article class="catalog-benefit catalog-benefit--silver catalog-benefit--wide">
+        <div class="benefit-copy">
+          <h3>Распылители</h3>
+          <p>Распылители для дизельных форсунок. Подбор по маркировке.</p>
+          <a class="benefit-link" href="catalog.html?category=nozzles">К распылителям <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="benefit-art">
+          <img src="assets/catalog-cards/editorial-nozzle.webp" alt="" width="1406" height="954" loading="lazy">
+        </div>
+      </article>
+      <article class="catalog-benefit catalog-benefit--orange catalog-benefit--wide">
+        <div class="benefit-copy">
+          <h3>Для СТО и дизельных центров</h3>
+          <p>Уточните наличие и запросите оптовый расчёт по списку деталей.</p>
+          <a class="benefit-link" href="https://forsunkipro.ru/company/usloviya-sotrudnichestva/">Условия работы <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="benefit-art">
+          <img src="assets/catalog-cards/editorial-tray.webp" alt="" width="1440" height="960" loading="lazy">
+        </div>
+      </article>
+    </section>
+    <section class="selection-help" id="selection" aria-labelledby="help-title">
+      <div class="selection-copy">
+        <h2 id="help-title">Не знаете артикул?</h2>
+        <p>Ищите номер на корпусе форсунки. На фото это 4928260 — верхняя строка слева от квадратного кода. Если маркировку трудно прочитать, позвоните нам.</p>
+        <a class="selection-phone" href="tel:+78002502743" aria-label="Позвонить по номеру 8 800 250-27-43">8 800 250-27-43</a>
       </div>
-      <div class="trade-bottom">
-        <span>Доставка по России и самовывоз в Москве, ул. Байкальская, 5с1</span>
-        <a href="https://forsunkipro.ru/personal/profile/?register=yes">Зарегистрироваться для оптовых цен</a>
-      </div>
+      <figure class="marking-example">
+        <svg viewBox="195 98 444 252" role="img" aria-label="Стрелка указывает на выгравированный номер 4928260 на корпусе форсунки Cummins">
+          <image href="assets/originals/injectors-3.jpg" width="640" height="480"/>
+          <path d="M375 146h48l37 78m-8-4 8 4 2-9" fill="none" stroke="#191919" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M375 146h48l37 78m-8-4 8 4 2-9" fill="none" stroke="#e88800" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <figcaption>Маркировка на корпусе форсунки Cummins QSX</figcaption>
+      </figure>
     </section>
   </main>
+  <footer class="footer shell"><a href="index.html" class="footer-brand">ФорсункиПро</a><span>Москва, ул. Байкальская, 5с1</span><a href="tel:+78002502743">8 800 250-27-43</a></footer>
 </body>
 </html>
